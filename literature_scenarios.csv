@@ -1,0 +1,7 @@
+scenario,p',c_esc,c_rej,winner,CSP-1_etc,CSP-2_etc,CSP-3_etc,savings_vs_CSP1
+Electronics-low,0.01,30,300,CSP-2,339.1,309.4,309.8,8.8
+Electronics-high,0.03,80,800,CSP-2,1600.0,1600.0,1600.0,0.0
+Automotive,0.005,150,1200,CSP-2,813.6,753.8,754.1,7.3
+Food-packaging,0.02,25,200,CSP-2,549.2,510.0,510.9,7.1
+Pharma-critical,0.001,500,2000,CSP-2,525.2,505.2,505.3,3.8
+Textile,0.08,15,100,CSP-2,1295.2,1221.6,1228.6,5.7

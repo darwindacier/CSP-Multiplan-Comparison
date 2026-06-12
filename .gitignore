@@ -1,0 +1,110 @@
+# =============================================================================
+# Gitignore for public repository: CSP Multi-Plan Economic Comparison
+# Strategy: include source code, data (CSVs), and generated figures so the
+# paper can be compiled and results inspected without running scripts.
+# Exclude: LaTeX build artifacts, compiled PDF, Python cache, local config,
+# temporary bibliographic-search files, and internal notes/prompts.
+# =============================================================================
+
+# -----------------------------------------------------------------------------
+# LaTeX build artifacts
+# -----------------------------------------------------------------------------
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.synctex
+*.synctex.gz
+*.toc
+*.fls
+*.fdb_latexmk
+*.run.xml
+
+# Compiled paper PDF (regenerate with pdflatex)
+article_multiplan.pdf
+
+# -----------------------------------------------------------------------------
+# Python cache and virtual environments
+# -----------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# -----------------------------------------------------------------------------
+# Local editor / IDE / tool configuration
+# -----------------------------------------------------------------------------
+.claude/
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# -----------------------------------------------------------------------------
+# Operating-system files
+# -----------------------------------------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# -----------------------------------------------------------------------------
+# Backup and temporary files
+# -----------------------------------------------------------------------------
+*~
+*.bak
+*.swp
+*.tmp
+
+# -----------------------------------------------------------------------------
+# Compressed supplementary bundle (output artifact)
+# -----------------------------------------------------------------------------
+supplementary_material.zip
+
+# -----------------------------------------------------------------------------
+# Temporary bibliographic-search scripts and raw exports
+# These were used to find/verify references and are not part of the reproducible
+# analysis pipeline.
+# -----------------------------------------------------------------------------
+analyze_csvs.py
+analyze_scopus.py
+check_urls.py
+debug_bib.py
+finalize_scopus_refs.py
+find_existing_dois.py
+generate_bibtex.py
+generate_wos_tex_refs.py
+inspect_wos_abstracts.py
+list_entries.py
+process_scopus_bib.py
+process_wos_bib.py
+search_crossref.py
+search_crossref2.py
+search_openalex.py
+search_semantic.py
+verify_all_dois.py
+verify_dois.py
+verify_missing_dois.py
+verify_urls.py
+
+# Raw Scopus / Web of Science exports and intermediate processed files
+savedrecs*.bib
+scopus_*.bib
+scopus_export_*.crdownload
+scopus_post2016*
+wos_post2016*
+
+# -----------------------------------------------------------------------------
+# Internal notes, prompts, and working drafts
+# -----------------------------------------------------------------------------
+prompt_paper3.txt
+prompt_paper3_Q2.txt
+Revision_1.txt
+table_check.txt
+DEFINITIONS_RECONCILIATION.md
+journal.txt
+_commitmsg.tmp
